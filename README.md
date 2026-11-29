@@ -1,6 +1,6 @@
 # La Patisserie Du Coeur
 
-> **Benchmark copy.** This repository is a snapshot of [SeaBebop/La-Patisserie-Du-Coeur](https://github.com/SeaBebop/La-Patisserie-Du-Coeur) at commit `8b17fe8`, tagged `bench-baseline`. It serves as the fixed starting state for AI agent evaluation experiments. The original project is unchanged. Branches other than `main` are agent output and should not be treated as maintained code. Evaluation harness and results: [agent-eval-bench](https://github.com/SeaBebop/agent-eval-bench).
+> **Benchmark copy.** This repository is a snapshot of [SeaBebop/La-Patisserie-Du-Coeur](https://github.com/SeaBebop/La-Patisserie-Du-Coeur) at commit `8b17fe8`, tagged `bench-baseline`. It serves as the fixed starting state for AI agent evaluation experiments. The original project is unchanged. Branches other than `main` are agent output and should not be treated as maintained code.
 
 La Patisserie Du Coeur is an e-commerce bakery website that allows users to conveniently order bakery goods online. The website is built using Django REST API on the backend and ReactJS, Docker, and TailwindCSS on the frontend.
 ![image](https://github.com/SeaBebop/La-Patisserie-Du-Coeur/assets/54507045/eab797dd-fef7-4b25-8b71-99455a2d704a)
